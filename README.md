@@ -1,6 +1,6 @@
 &#x20;<div align="center">   <img src="assets/logo.png" alt="LitePad Logo" width="160"/> </div>
 
-<h1 align="center">LitePad\</h1>
+<h1 align="center">LitePad</h1>
 
 <p align="center">
 &#x20; <strong>A Lightweight. Modern. Powerful Text & Code Editor.</strong>
