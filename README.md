@@ -104,7 +104,7 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
-
+or Direct download the setup file for Windows from releases.
 That's it! LitePad is ready to use.
 
 ## ⌨️ Keyboard Shortcuts
